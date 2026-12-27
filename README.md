@@ -57,7 +57,7 @@ On IQ3_XXS, two runs each: holding back less graphics memory, 8-bit conversation
 basalt serve --config config.json
 ```
 
-It answers on `http://127.0.0.1:8080`, on your own computer only. It loads at the first question and leaves memory after 15 idle minutes. `min-free-vram-mib: 5000` means it only loads when that much graphics memory is free.
+It answers on `http://localhost:8080`, on your own computer only. It loads at the first question and leaves memory after 15 idle minutes. `min-free-vram-mib: 5000` means it only loads when that much graphics memory is free.
 
 I also use an expert profile, a file Basalt learns from your own use. Mine isn't here because it comes from my work, so your speed may differ a little.
 
